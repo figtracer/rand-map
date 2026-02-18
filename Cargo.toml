@@ -1,0 +1,20 @@
+[package]
+name = "rand-map"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A HashMap wrapper with randomized iteration order on every call, using coprime-stride permutation over IndexMap"
+repository = "https://github.com/figtracer/rand-map"
+keywords = ["map", "random", "iteration", "fairness", "indexmap"]
+categories = ["data-structures", "algorithms"]
+
+[dependencies]
+indexmap = "2"
+rand = "0.9"
+
+[lints.rust]
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+missing_const_for_fn = "warn"
